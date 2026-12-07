@@ -4,7 +4,7 @@
 
 This repository contains the code, data and results for the paper:
 
-> Rashid, A.; Mahmood, S.; Choudhary, R. *Urdu-Seg: A Rule-Based Word Segmenter and Benchmark for Noisy Urdu Social Media Text.* Submitted to *AI* (MDPI), 2026.
+> Rashid, A.; Mahmood, S.; Choudhary, R. *Urdu-Seg: A Rule-Based Word Segmenter and Benchmark for Noisy Urdu Social Media Text.
 
 Urdu is often written with missing or extra spaces, and many words are written together or broken apart. Urdu-Seg fixes the most frequent of these problems with six ordered rules. It needs no annotated training data and works as a drop-in spaCy tokenizer.
 
