@@ -1,0 +1,21 @@
+# Urdu-Seg itself (src/urduseg.py) and reproduce.py need only the Python standard library (3.8+).
+
+# Optional: use Urdu-Seg as a spaCy tokenizer
+spacy>=3.7,<3.9
+
+# notebook/run_baselines.ipynb (toolkit baselines)
+nltk
+stanza
+indic-nlp-library
+psutil
+
+# notebook/run_crf.ipynb (CRF baseline)
+python-crfsuite
+
+# src/annotation_tools (Excel annotation sheets)
+openpyxl
+
+# src/bilstm_crf_baseline.py (neural baseline, runs on CPU)
+torch
+
+# UNLT comparison (src/run_unlt.py + unlt/): Java 8 or newer, see unlt/HOW_TO_RUN_UNLT.md
